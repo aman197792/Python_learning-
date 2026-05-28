@@ -1,0 +1,12 @@
+prefix=C:/VS WORK FILES/data Analytics by krish/vene/Library
+exec_prefix=C:/VS WORK FILES/data Analytics by krish/vene/Library
+libdir=C:/VS WORK FILES/data Analytics by krish/vene/Library/lib
+includedir=C:/VS WORK FILES/data Analytics by krish/vene/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: -lstdc++ 
+Requires.private: 
+Cflags: -I${includedir} 
